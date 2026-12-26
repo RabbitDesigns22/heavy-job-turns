@@ -46,7 +46,7 @@ waiting    1.1 min  full tests: shop app  (pid 7788)
 With the [skills CLI](https://skills.sh):
 
 ```bash
-npx skills@1.8.1 add https://github.com/RabbitDesigns22/heavy-job-turns/tree/PINNED
+npx skills@1.8.1 add https://github.com/RabbitDesigns22/heavy-job-turns/tree/431b800b9c5f9510b0f37055c08d914fa2b0ea4e
 ```
 
 Or manually: copy `skills/heavy-job-turns/` into `~/.claude/skills/` for all your projects, or into `.claude/skills/` for one project.
@@ -64,4 +64,4 @@ It only coordinates sessions that use it, so put the command in your project rul
 
 Con esta skill, todos los chats usan la misma fila: el trabajo espera, corre cuando le toca y, si se cae, su lugar se libera solo. También le enseña al agente a mirar si la máquina está llena antes de culpar al código, subir tiempos de espera o repetir.
 
-Instalar: `npx skills@1.8.1 add https://github.com/RabbitDesigns22/heavy-job-turns/tree/PINNED`
+Instalar: `npx skills@1.8.1 add https://github.com/RabbitDesigns22/heavy-job-turns/tree/431b800b9c5f9510b0f37055c08d914fa2b0ea4e`
